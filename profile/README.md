@@ -1,7 +1,5 @@
 <div align="center">
 
-# SONA Team
-
 **2026 우리WON 청년 IT 아카데미 | 최종 프로젝트**
 
 AI 기반 보험 상품설명서 사전 검증 및 개선 솔루션
