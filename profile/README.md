@@ -18,8 +18,6 @@ AI 기반 보험 상품설명서 사전 검증 및 개선 솔루션
 
 ## 👥 Team Members
 
-## 👥 Team Members
-
 | 이승태<br/>([@gffd94](https://github.com/gffd94)) | 김동하<br/>([@andrewmh342-ops](https://github.com/andrewmh342-ops)) | 김예지<br/>([@yezixx](https://github.com/yezixx)) | 선예린<br/>([@yelynn-dot](https://github.com/yelynn-dot)) | 엄지인<br/>([@jiineom](https://github.com/jiineom)) |
 | :---: | :---: | :---: | :---: | :---: |
 | <img width="100" src="https://github.com/gffd94.png"/> | <img width="100" src="https://github.com/andrewmh342-ops.png"/> | <img width="100" src="https://github.com/yezixx.png"/> | <img width="100" src="https://github.com/yelynn-dot.png"/> | <img width="100" src="https://github.com/jiineom.png"/> |
