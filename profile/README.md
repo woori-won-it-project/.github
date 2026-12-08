@@ -21,8 +21,6 @@
 | **약 13분 → 3분 10초** | **5분 33초 → 평균 약 2분** | **FE 917건 · BE 556건** | **오답 155 → 102개** |
 | GPT 호출 157회 이상 → 98회 | 동시 실행 4 → 8 | 라인 80.23% · 80.97% | 평균 이해도 65.9 → 72.1점 (시연 1회) |
 
-시연 영상: [확인 필요]
-
 ## 왜 만들었나
 
 2025년 보험 민원은 **62,937건**입니다. 전체 금융민원의 **49%** 를 차지합니다.
@@ -161,6 +159,5 @@ Drain(서버를 내리기 전에 진행 중인 실험이 끝나길 기다리는 
 | 자료 | 주소 |
 | :-- | :-- |
 | 서비스 | [www.woorisona.site](https://www.woorisona.site) |
-| 시연 영상 | [확인 필요] |
 | Frontend | [sona-front](https://github.com/woori-won-it-project/sona-front) |
 | Server | [sona-server](https://github.com/woori-won-it-project/sona-server) |
