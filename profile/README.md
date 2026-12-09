@@ -4,6 +4,8 @@
 
 AI 기반 보험 상품설명서 사전 검증 및 개선 솔루션
 
+[📑 발표자료 보기](https://woori-won-it-project.github.io/sona-presentation/)
+
 </div>
 
 ---
